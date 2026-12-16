@@ -27,16 +27,16 @@ const links = [
     </div>
     <div class="my-1 w-full text-center text-xs tracking-wider text-zinc-400">
       UNITE, SURVIVE, THRIVE!
-    </div>
-    <div class="mb-2 flex w-full flex-col text-xl leading-5">
-      <span
+		</div>
+    <ul class="mb-2 flex w-full flex-col text-xl leading-5">
+      <li
         >&gt; <a href="/" class="transition-colors hover:text-emerald-400"
           ><b>Home</b></a
-        ></span
+        ></li
       >
       {
         links.map(({ name, href, target }) => (
-          <span>
+          <li>
             &gt;{" "}
             <a
               href={href}
@@ -46,7 +46,7 @@ const links = [
               {name}
               {target == "_blank" ? " ↗" : ""}
             </a>
-          </span>
+          </li>
         ))
       }
     </div>
